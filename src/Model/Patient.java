@@ -1,11 +1,9 @@
-package Model;
-
+package model;
 
 public class Patient extends Person {
     private String email;
     private String phone;
     private int age;
-
 
     public Patient(int id, String name, String email, String phone, int age) {
         super(id, name);
@@ -37,5 +35,9 @@ public class Patient extends Person {
     public void setAge(int age) {
         this.age = age;
     }
-}
 
+    @Override
+    public String getInfo() {
+        return "Patient: " + getName() + ", Age: " + age + ", Email: " + email;
+    }
+}

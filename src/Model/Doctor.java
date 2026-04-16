@@ -1,4 +1,4 @@
-package Model;
+package model;
 
 public class Doctor extends Person {
     private String specialization;
@@ -14,5 +14,10 @@ public class Doctor extends Person {
 
     public void setSpecialization(String specialization) {
         this.specialization = specialization;
+    }
+
+    @Override
+    public String getInfo() {
+        return "Doctor: " + getName() + ", Specialization: " + specialization;
     }
 }

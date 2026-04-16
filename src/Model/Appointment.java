@@ -1,4 +1,4 @@
-package Model;
+package model;
 
 public class Appointment {
     private int id;
