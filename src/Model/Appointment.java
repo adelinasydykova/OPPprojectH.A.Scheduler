@@ -52,4 +52,12 @@ public class Appointment {
     public void setStatus(String status) {
         this.status = status;
     }
+    @Override
+    public String toString() {
+        return "Appointment ID: " + id +
+                ", Patient ID: " + patientId +
+                ", Doctor ID: " + doctorId +
+                ", Date: " + date +
+                ", Status: " + status;
+    }
 }
