@@ -99,5 +99,5 @@ Export
 # Screenshots
 (In presentation)
 
-## Presentation
-(Link will be added)
+# Presentation
+https://github.com/adelinasydykova/OPPprojectH.A.Scheduler/blob/main/Hospital%20Appointment%20Scheduler.pptx
